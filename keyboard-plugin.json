@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "feature": "input.native-switch",
+  "id": "lazyest-keyboard",
+  "name": "Lazyest Keyboard",
+  "version": "0.1.0",
+  "build": 14,
+  "revision": 1,
+  "architecture": "arm64",
+  "asset": "Lazyest-Keyboard-Setup-0.1.0-build14-r1-arm64.zip",
+  "bytes": 3982776,
+  "sha256": "ab38d594328774aeb95184f1fc5b7450668cea077b6d86709f0295207483dbe1"
+}
