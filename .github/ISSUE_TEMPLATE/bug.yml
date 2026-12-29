@@ -1,0 +1,29 @@
+name: 문제 제보 · Bug report
+description: Lazyest Keyboard 사용 중 생긴 문제 · Something went wrong
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Lazyest Keyboard · 공개 글 / Public issue**
+        암호, 키, 개인 문서, 입력 내용, 원본 로그를 올리지 마세요. [보안 문제는 비공개로 제보하세요.](https://github.com/lazyest-hyun/lazyest-keyboard-plugin/security/advisories/new)
+        Omit credentials, personal files, typed text and raw logs. [Report security issues privately.](https://github.com/lazyest-hyun/lazyest-keyboard-plugin/security/advisories/new)
+  - type: input
+    id: environment
+    attributes:
+      label: macOS · 입력기 버전 / macOS and input method versions
+      description: 아는 범위만 적어 주세요. Share what you know.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 재현 순서 / Steps to reproduce
+      placeholder: "입력기 설치나 한글 조합 · installing the input method or typing in Korean"
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: 기대한 결과와 실제 결과 / Expected and actual results
+    validations:
+      required: true
