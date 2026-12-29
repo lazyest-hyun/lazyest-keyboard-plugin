@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 보안 문제 · Report a vulnerability privately
+    url: https://github.com/lazyest-hyun/lazyest-keyboard-plugin/security/advisories/new
+    about: 공개 이슈에 올리지 마세요. Keep security details private.
+  - name: Lazyest Apps · 앱과 공식 도구
+    url: https://github.com/lazyest-hyun/lazyest-apps-releases/issues/new/choose
+    about: 앱 설정, 도구 설치와 실행 · Host settings, tool installation and launch
